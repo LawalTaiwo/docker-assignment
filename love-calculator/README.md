@@ -99,11 +99,10 @@ Create the `love-calculator` repository on Docker Hub and set its visibility to 
 ## GitHub submission
 Create a public GitHub repository named `docker-assignment`. Upload this project folder and its screenshots.
 
-**GitHub repository:** https://github.com/YOUR_GITHUB_USERNAME/docker-assignment
+**GitHub repository:** https://github.com/LawalTaiwo/docker-assignment
 
 ## Required screenshots
-Save genuine screenshots from your own terminal and browser in the `screenshots/` directory:
-
+Save genuine screenshots from your own terminal and browser in the `screenshots/` directory
 1. `docker-images.png` – output of `docker images` showing your application image.
 2. `dockerhub-repository.png` – your public Docker Hub repository page showing the pushed image/tag.
 3. `docker-volumes.png` – output of `docker volume ls` and, `docker volume inspect`.
